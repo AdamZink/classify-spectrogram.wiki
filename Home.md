@@ -1,6 +1,6 @@
 ### Welcome to the classify-spectrogram wiki!
 
-This project is all about extracting musical data from audio by using spectrograms and trying various algorithms.
+This project is all about extracting musical data from audio by using various algorithms to process spectrogram data.
 
 The current and simplest algorithm is K-nearest neighbors, which requires computing the Euclidian distance between the sample and each of the training data. Thus, the performance will not scale very well for larger amounts of training data.
 
